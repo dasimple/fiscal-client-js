@@ -1,6 +1,6 @@
 {
   "name": "@dixatrix/fiscal-client",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "TypeScript/JavaScript client for the Dixatrix Fiscal API (port of Dixatrix.Fiscal / FiscalSharp)",
   "license": "UNLICENSED",
   "type": "module",
