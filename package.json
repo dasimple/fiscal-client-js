@@ -2,7 +2,16 @@
   "name": "@dixatrix/fiscal-client",
   "version": "0.1.1",
   "description": "TypeScript/JavaScript client for the Dixatrix Fiscal API (port of Dixatrix.Fiscal / FiscalSharp)",
-  "license": "UNLICENSED",
+  "license": "MIT",
+  "author": "DaSimple",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dasimple/fiscal-client-js.git"
+  },
+  "homepage": "https://github.com/dasimple/fiscal-client-js#readme",
+  "bugs": {
+    "url": "https://github.com/dasimple/fiscal-client-js/issues"
+  },
   "type": "module",
   "main": "./dist/fiscal-client.cjs",
   "module": "./dist/fiscal-client.mjs",
