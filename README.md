@@ -2,7 +2,37 @@
 
 TypeScript/JavaScript client for the Dixatrix Fiscal API. Its only runtime dependency is `bignumber.js`.
 
-Requires Node 18 or later, or any runtime with a global `fetch`.
+## Installation
+
+```sh
+npm install @dixatrix/fiscal-client
+```
+
+Requires Node 18 or later, or a modern browser. The package supports ES modules, CommonJS and browsers, and includes TypeScript types.
+
+**ES modules**, also for bundlers such as Vite, webpack or Angular:
+
+```js
+import { FiscalTradeClient } from '@dixatrix/fiscal-client';
+```
+
+**CommonJS**:
+
+```js
+const { FiscalTradeClient } = require('@dixatrix/fiscal-client');
+```
+
+**Browser**, without a bundler. Load `bignumber.js` first; the library is then available as the global `DixatrixFiscal`:
+
+```html
+<script src="https://unpkg.com/bignumber.js@11/dist/bignumber.js"></script>
+<script src="https://unpkg.com/@dixatrix/fiscal-client/dist/fiscal-client.browser.js"></script>
+<script>
+  const { FiscalTradeClient } = DixatrixFiscal;
+</script>
+```
+
+> **Note:** in a browser, the Fiscal server must allow requests from your site (CORS), and credentials in the page are visible to its visitors.
 
 ## Usage
 
