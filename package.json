@@ -1,0 +1,47 @@
+{
+  "name": "@dixatrix/fiscal-client",
+  "version": "0.1.0",
+  "description": "TypeScript/JavaScript client for the Dixatrix Fiscal API (port of Dixatrix.Fiscal / FiscalSharp)",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "./dist/fiscal-client.cjs",
+  "module": "./dist/fiscal-client.mjs",
+  "types": "./dist/fiscal-client.d.cts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/fiscal-client.d.mts",
+        "default": "./dist/fiscal-client.mjs"
+      },
+      "require": {
+        "types": "./dist/fiscal-client.d.cts",
+        "default": "./dist/fiscal-client.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "rimraf ./dist",
+    "build": "npm run clean && rollup -c",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@rollup/plugin-typescript": "^12.3.1",
+    "rimraf": "^6.1.4",
+    "rollup": "^4.70.0",
+    "rollup-plugin-dts": "^6.5.1",
+    "tsdown": "^0.21.10",
+    "tslib": "^2.9.1",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "bignumber.js": "^11.1.5"
+  }
+}
